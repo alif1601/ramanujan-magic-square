@@ -44,8 +44,8 @@
     content="default-src 'self';
              img-src 'self' data: https:;
              style-src 'self' 'unsafe-inline';
-             script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.gstatic.com;
-             connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com;
+             script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.gstatic.com https://vercel.live https://*.vercel-scripts.com;
+             connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://vercel.live https://*.vercel-scripts.com https://vitals.vercel-insights.com;
              object-src 'none';
              base-uri 'self';
              frame-ancestors 'none';"
@@ -53,6 +53,7 @@
 
   <link rel="stylesheet" href="./nav.css" />
   <script defer src="./nav.js"></script>
+  <script defer src="./speed-insights.js"></script>
 
   <style>
     :root {

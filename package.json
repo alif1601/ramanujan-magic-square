@@ -1,0 +1,22 @@
+{
+  "name": "ramanujan-magic-square",
+  "version": "1.0.0",
+  "description": "Ramanujan-style 4x4 birthday magic square generator",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alif1601/ramanujan-magic-square.git"
+  },
+  "keywords": ["ramanujan", "magic-square", "birthday", "calculator", "mathematics"],
+  "author": "Alif Rabbi",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/alif1601/ramanujan-magic-square/issues"
+  },
+  "homepage": "https://github.com/alif1601/ramanujan-magic-square#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  }
+}
